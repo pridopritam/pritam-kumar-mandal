@@ -70,7 +70,6 @@ My name is **Pritam Kumar Mandal** (**PRIDO**). I am the founder and lead develo
 
 - **Email Support:** [pridopritam.co@gmail.com](mailto:pridopritam.co@gmail.com)
 - **Bug Reports & Feedback:** Send the app name and the issue via email.
-- 
 - **Instagram:** [@pritam__co](https://instagram.com/pritam__co)
 
 ---
